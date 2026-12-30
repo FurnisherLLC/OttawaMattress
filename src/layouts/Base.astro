@@ -25,7 +25,16 @@ const { title, description, canonical, schema, ogImage } = Astro.props;
       schema={schema}
       ogImage={ogImage}
     />
-  </head>
+  
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1P35NGPFWN"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-1P35NGPFWN');
+    </script>
+</head>
   <body>
     <Nav />
     <main id="main-content">
